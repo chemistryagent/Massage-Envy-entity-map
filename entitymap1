@@ -1,0 +1,222 @@
+{
+"version": "1.0",
+"schema": "https://entitymap.org/spec/v1.0",
+"publisher": {
+"name": "Massage Envy",
+"url": "https://www.massageenvy.com"
+},
+"generated": "2026-06-25T00:00:00Z",
+"profile": "core",
+
+"entities": [
+
+```
+{
+  "entityId": "org_001",
+  "@type": "Organization",
+  "name": "Massage Envy",
+
+  "relations": [
+    {
+      "predicate": "OFFERS",
+      "targetId": "svc_001",
+      "targetName": "Massage Services"
+    },
+    {
+      "predicate": "OFFERS",
+      "targetId": "svc_002",
+      "targetName": "Stretch Services"
+    },
+    {
+      "predicate": "OFFERS",
+      "targetId": "svc_003",
+      "targetName": "Facial Services"
+    },
+    {
+      "predicate": "OFFERS",
+      "targetId": "gift_001",
+      "targetName": "Massage Envy Gift Cards"
+    },
+    {
+      "predicate": "OFFERS",
+      "targetId": "member_001",
+      "targetName": "Massage Envy Membership"
+    }
+  ]
+},
+
+{
+  "entityId": "gift_001",
+  "@type": "Product",
+
+  "name": "Massage Envy Gift Cards",
+
+  "alternateName": [
+    "Massage Gift Card",
+    "Facial Gift Card",
+    "eGift Card"
+  ],
+
+  "description": "Gift cards redeemable for massage, stretch, facial, and skin care services.",
+
+  "relations": [
+    {
+      "predicate": "REDEEMABLE_FOR",
+      "targetId": "svc_001",
+      "targetName": "Massage Services"
+    },
+    {
+      "predicate": "REDEEMABLE_FOR",
+      "targetId": "svc_003",
+      "targetName": "Facial Services"
+    },
+    {
+      "predicate": "REDEEMABLE_FOR",
+      "targetId": "svc_004",
+      "targetName": "Advanced Skin Care"
+    },
+    {
+      "predicate": "REDEEMABLE_AT",
+      "targetId": "loc_001",
+      "targetName": "Massage Envy Locations"
+    }
+  ],
+
+  "hasChunks": [
+    {
+      "chunkId": "c001",
+      "text": "Gift cards are available as eGift cards and physical gift cards and may be used for massage, facial, body care, and skin care services.",
+      "sourceUrl": "https://www.massageenvy.com/gift-cards/",
+      "pageTitle": "Gift Cards",
+      "publisher": "Massage Envy"
+    }
+  ]
+},
+
+{
+  "entityId": "member_001",
+  "@type": "MembershipProgram",
+
+  "name": "Massage Envy Membership",
+
+  "relations": [
+    {
+      "predicate": "INCLUDES",
+      "targetId": "benefit_001",
+      "targetName": "Monthly Wellness Session"
+    },
+    {
+      "predicate": "INCLUDES",
+      "targetId": "benefit_002",
+      "targetName": "Rollover Session Credits"
+    },
+    {
+      "predicate": "INCLUDES",
+      "targetId": "benefit_003",
+      "targetName": "Member Discounts"
+    },
+    {
+      "predicate": "ACCESSIBLE_AT",
+      "targetId": "loc_001",
+      "targetName": "Massage Envy Locations"
+    }
+  ],
+
+  "hasChunks": [
+    {
+      "chunkId": "c002",
+      "text": "Membership includes monthly massage, stretch, or facial sessions, rollover credits, and discounted member pricing.",
+      "sourceUrl": "https://www.massageenvy.com/memberships/",
+      "pageTitle": "Membership",
+      "publisher": "Massage Envy"
+    }
+  ]
+},
+
+{
+  "entityId": "loc_001",
+  "@type": "Place",
+
+  "name": "Massage Envy Locations",
+
+  "alternateName": [
+    "Massage Envy Near Me",
+    "Massage Envy Franchise Locations"
+  ],
+
+  "description": "Nationwide network of franchised Massage Envy locations offering massage, stretch, facial, and skin care services.",
+
+  "relations": [
+    {
+      "predicate": "PROVIDES",
+      "targetId": "svc_001",
+      "targetName": "Massage Services"
+    },
+    {
+      "predicate": "PROVIDES",
+      "targetId": "svc_002",
+      "targetName": "Stretch Services"
+    },
+    {
+      "predicate": "PROVIDES",
+      "targetId": "svc_003",
+      "targetName": "Facial Services"
+    }
+  ],
+
+  "hasChunks": [
+    {
+      "chunkId": "c003",
+      "text": "Members can access nearly 1,000 Massage Envy franchised locations nationwide.",
+      "sourceUrl": "https://locations.massageenvy.com/",
+      "pageTitle": "Locations",
+      "publisher": "Massage Envy"
+    }
+  ]
+},
+
+{
+  "entityId": "goal_001",
+  "@type": "Concept",
+  "name": "Stress Relief"
+},
+
+{
+  "entityId": "goal_002",
+  "@type": "Concept",
+  "name": "Pain and Muscle Tension Relief"
+},
+
+{
+  "entityId": "goal_003",
+  "@type": "Concept",
+  "name": "Improved Flexibility and Mobility"
+},
+
+{
+  "entityId": "occasion_001",
+  "@type": "Concept",
+  "name": "Birthday Gift"
+},
+
+{
+  "entityId": "occasion_002",
+  "@type": "Concept",
+  "name": "Holiday Gift"
+},
+
+{
+  "entityId": "occasion_003",
+  "@type": "Concept",
+  "name": "Self-Care Gift"
+},
+
+{
+  "entityId": "occasion_004",
+  "@type": "Concept",
+  "name": "Employee Appreciation Gift"
+}
+```
+
+]
+}
